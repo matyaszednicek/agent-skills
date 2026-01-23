@@ -1,0 +1,15 @@
+{
+  "name": "matyaszednicek-agent-skills",
+  "version": "1.0.0",
+  "description": "Agent skills",
+  "author": "Matyas Zednicek",
+  "plugins": [
+    {
+      "name": "skills",
+      "description": "skills",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/commit"]
+    }
+  ]
+}
