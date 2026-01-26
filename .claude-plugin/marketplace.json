@@ -10,6 +10,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/commit"]
+    },
+    {
+      "name": "cb-sentry-logging",
+      "description": "cb-sentry-logging",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cb-sentry-logging"]
     }
   ]
 }
